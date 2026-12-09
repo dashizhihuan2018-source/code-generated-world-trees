@@ -1,0 +1,696 @@
+[
+  {
+    "number": "SM0001",
+    "id": "trees-proc-hz-tallow",
+    "name": "乌桕",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/trees",
+    "origin": "generated"
+  },
+  {
+    "number": "SM0002",
+    "id": "trees-proc-hz-camphor",
+    "name": "香樟",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/trees",
+    "origin": "generated"
+  },
+  {
+    "number": "SM0003",
+    "id": "trees-proc-hz-peach",
+    "name": "白堤碧桃",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/695f0a3ec13ba849645a8c33d897067fc8d72c13/source-trees-9e954b59200a49edb01e.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "SM0004",
+    "id": "trees-proc-hz-cherry",
+    "name": "太子湾山樱",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/trees",
+    "origin": "generated"
+  },
+  {
+    "number": "SM0005",
+    "id": "trees-proc-hz-willow",
+    "name": "白堤垂柳",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/trees",
+    "origin": "generated"
+  },
+  {
+    "number": "SM0006",
+    "id": "trees-proc-hz-osmanthus",
+    "name": "满觉陇桂花",
+    "author": "代码生成世界 contributors；叶片影像 Juni (jam343)",
+    "license": "MIT（源码和原创几何）；CC BY 2.0（叶片衍生贴图）",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Osmanthus_fragrans.jpg",
+    "origin": "generated"
+  },
+  {
+    "number": "SM0007",
+    "id": "trees-proc-hz-plum",
+    "name": "灵峰梅树",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/trees",
+    "origin": "generated"
+  },
+  {
+    "number": "SM0008",
+    "id": "trees-proc-hz-ginkgo",
+    "name": "秋色银杏",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/trees",
+    "origin": "generated"
+  },
+  {
+    "number": "SM0009",
+    "id": "trees-proc-hz-redwood",
+    "name": "秋色水杉",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/trees",
+    "origin": "generated"
+  },
+  {
+    "number": "SM0010",
+    "id": "trees-proc-hz-sweetgum",
+    "name": "三裂叶枫香",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/trees",
+    "origin": "generated"
+  },
+  {
+    "number": "SM0011",
+    "id": "trees-hq-silver-birch",
+    "name": "白桦 · 垂枝绿冠",
+    "author": "blend.file",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/birch-tree-23a16e74154443d7b67149db31eee816",
+    "origin": "derived"
+  },
+  {
+    "number": "SM0012",
+    "id": "trees-hq-jacaranda-tree",
+    "name": "蓝花楹 · 展冠",
+    "author": "Rico Cilliers、Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/jacaranda_tree",
+    "origin": "derived"
+  },
+  {
+    "number": "SM0013",
+    "id": "trees-hq-tree-small-02",
+    "name": "非洲阔叶树 · 疏冠",
+    "author": "Rico Cilliers",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/tree_small_02",
+    "origin": "derived"
+  },
+  {
+    "number": "SM0014",
+    "id": "trees-hq-fir-tree-01-a",
+    "name": "冷杉 · 密冠株",
+    "author": "Rob Tuytel、Rico Cilliers",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/fir_tree_01",
+    "origin": "derived"
+  },
+  {
+    "number": "SM0015",
+    "id": "trees-hq-fir-tree-01-b",
+    "name": "冷杉 · 偏冠株",
+    "author": "Rob Tuytel、Rico Cilliers",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/fir_tree_01",
+    "origin": "derived"
+  },
+  {
+    "number": "SM0016",
+    "id": "trees-hq-fir-tree-01-c",
+    "name": "冷杉 · 疏冠株",
+    "author": "Rob Tuytel、Rico Cilliers",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/fir_tree_01",
+    "origin": "collected"
+  },
+  {
+    "number": "SM0017",
+    "id": "trees-hq-pine-tree-01-a",
+    "name": "松树 · 长干株",
+    "author": "Rob Tuytel、Rico Cilliers",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/pine_tree_01",
+    "origin": "derived"
+  },
+  {
+    "number": "SM0018",
+    "id": "trees-hq-pine-tree-01-b",
+    "name": "松树 · 展枝株",
+    "author": "Rob Tuytel、Rico Cilliers",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/pine_tree_01",
+    "origin": "derived"
+  },
+  {
+    "number": "SM0019",
+    "id": "trees-hq-pine-tree-01-c",
+    "name": "松树 · 斜枝株",
+    "author": "Rob Tuytel、Rico Cilliers",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/pine_tree_01",
+    "origin": "derived"
+  },
+  {
+    "number": "SM0020",
+    "id": "trees-hq-island-tree-01",
+    "name": "海岛树 · 粗干株",
+    "author": "Rob Tuytel、Rico Cilliers",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/island_tree_01",
+    "origin": "derived"
+  },
+  {
+    "number": "SM0021",
+    "id": "trees-hq-island-tree-02",
+    "name": "海岛树 · 双干株",
+    "author": "Rob Tuytel、Rico Cilliers",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/island_tree_02",
+    "origin": "derived"
+  },
+  {
+    "number": "SM0022",
+    "id": "trees-hq-island-tree-03",
+    "name": "海岛树 · 露根株",
+    "author": "Rob Tuytel、Rico Cilliers",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/island_tree_03",
+    "origin": "derived"
+  },
+  {
+    "number": "SM0023",
+    "id": "trees-hq-quiver-tree-01",
+    "name": "箭袋树 · 分叉株",
+    "author": "James Ray Cock、Dario Barresi、Rico Cilliers",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/quiver_tree_01",
+    "origin": "collected"
+  },
+  {
+    "number": "SM0024",
+    "id": "trees-hq-quiver-tree-02",
+    "name": "箭袋树 · 单冠株",
+    "author": "Dario Barresi、Rico Cilliers",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/quiver_tree_02",
+    "origin": "derived"
+  },
+  {
+    "number": "SM0025",
+    "id": "trees-proc-japanese-maple",
+    "name": "鸡爪槭 · 红叶平冠",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/f11734997307aabb10cad19c021c502ab4ac61fe/source-trees-ba5baa026da2e83c841e.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "SM0026",
+    "id": "trees-proc-banyan",
+    "name": "榕树 · 气根支柱",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/f11734997307aabb10cad19c021c502ab4ac61fe/source-trees-ba5baa026da2e83c841e.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "SM0027",
+    "id": "trees-proc-blue-spruce",
+    "name": "蓝云杉 · 轮生锥冠",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/f11734997307aabb10cad19c021c502ab4ac61fe/source-trees-ba5baa026da2e83c841e.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "SM0028",
+    "id": "trees-proc-date-palm",
+    "name": "海枣 · 羽状长叶",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/f11734997307aabb10cad19c021c502ab4ac61fe/source-trees-ba5baa026da2e83c841e.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "SM0029",
+    "id": "trees-proc-saucer-magnolia",
+    "name": "二乔玉兰 · 杯状春花",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/f11734997307aabb10cad19c021c502ab4ac61fe/source-trees-ba5baa026da2e83c841e.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "SM0030",
+    "id": "trees-proc-hz-somei-yoshino",
+    "name": "太子湾染井吉野樱",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://www.nju.edu.cn/ysl/info/1361/9941.htm",
+    "origin": "generated"
+  },
+  {
+    "number": "SM0031",
+    "id": "trees-proc-hz-longjing-tea",
+    "name": "西湖龙井春茶树",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200014043",
+    "origin": "generated"
+  },
+  {
+    "number": "SM0032",
+    "id": "trees-scan-3bb1c5445e22",
+    "name": "公园悬铃木分枝干架",
+    "author": "matousekfoto",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/plane-tree-trunk-3bb1c5445e22498db449a296b34620a5",
+    "sources": [
+      {
+        "label": "原作者模型及授权",
+        "url": "https://sketchfab.com/3d-models/plane-tree-trunk-3bb1c5445e22498db449a296b34620a5"
+      },
+      {
+        "label": "固定版本归档 GLB",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-044/3bb1c5445e22498db449a296b34620a5.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "SM0033",
+    "id": "trees-scan-51ba62a6d456",
+    "name": "杨树朽桩与劈裂木纤维",
+    "author": "axonite",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/old-dry-broken-stump-51ba62a6d456485c81a436088acf6630",
+    "sources": [
+      {
+        "label": "原作者模型及授权",
+        "url": "https://sketchfab.com/3d-models/old-dry-broken-stump-51ba62a6d456485c81a436088acf6630"
+      },
+      {
+        "label": "固定版本归档 GLB",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-027/51ba62a6d456485c81a436088acf6630.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "SM0034",
+    "id": "trees-scan-870b595eda44",
+    "name": "鹅耳枥倒木根盘",
+    "author": "matousekfoto",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/uprooted-fallen-hornbeam-tree-870b595eda444b4ea23ab9f1db629942",
+    "sources": [
+      {
+        "label": "原作者模型及授权",
+        "url": "https://sketchfab.com/3d-models/uprooted-fallen-hornbeam-tree-870b595eda444b4ea23ab9f1db629942"
+      },
+      {
+        "label": "固定版本归档 GLB",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-025/870b595eda444b4ea23ab9f1db629942.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "SM0035",
+    "id": "trees-scan-61a7d76c03df",
+    "name": "云杉采伐迹地木桩",
+    "author": "matousekfoto",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/spruce-tree-stump-61a7d76c03df4025b58040eaa9815995",
+    "sources": [
+      {
+        "label": "原作者模型及授权",
+        "url": "https://sketchfab.com/3d-models/spruce-tree-stump-61a7d76c03df4025b58040eaa9815995"
+      },
+      {
+        "label": "固定版本归档 GLB",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-039/61a7d76c03df4025b58040eaa9815995.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "SM0036",
+    "id": "trees-scan-4ef20a3b4e42",
+    "name": "着生层叠菌盖的残桩",
+    "author": "Avot",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/tree-stump-4ef20a3b4e424816b606de8ea0274836",
+    "sources": [
+      {
+        "label": "原作者模型及授权",
+        "url": "https://sketchfab.com/3d-models/tree-stump-4ef20a3b4e424816b606de8ea0274836"
+      },
+      {
+        "label": "固定版本归档 GLB",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-153/4ef20a3b4e424816b606de8ea0274836.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "SM0037",
+    "id": "trees-scan-c6b6469facad",
+    "name": "栎树撕裂立枯桩",
+    "author": "chrisg4919",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/photoscanned-dead-oak-stump-c6b6469facad4fc3b77d866bfc2bd913",
+    "sources": [
+      {
+        "label": "原作者模型及授权",
+        "url": "https://sketchfab.com/3d-models/photoscanned-dead-oak-stump-c6b6469facad4fc3b77d866bfc2bd913"
+      },
+      {
+        "label": "固定版本归档 GLB",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-099/c6b6469facad4fc3b77d866bfc2bd913.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "SM0038",
+    "id": "trees-scan-232dee257464",
+    "name": "杜鹃苔玉盆景",
+    "author": "ddd",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/kokedama-tsutsuji-232dee2574644c858fef83f06a945f12",
+    "sources": [
+      {
+        "label": "原作者模型及授权",
+        "url": "https://sketchfab.com/3d-models/kokedama-tsutsuji-232dee2574644c858fef83f06a945f12"
+      },
+      {
+        "label": "固定版本归档 GLB",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-112/232dee2574644c858fef83f06a945f12.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "SM0039",
+    "id": "trees-v4-hz-loquat",
+    "name": "塘栖枇杷结果树",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?lvl=sp&name=Eriobotrya~japonica&page=nswfl",
+    "origin": "generated"
+  },
+  {
+    "number": "SM0040",
+    "id": "trees-scan-71cf2fd0f8e1",
+    "name": "伤口包覆中的树干截段",
+    "author": "3dhdscan",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/an-overgrown-wound-on-a-tree-71cf2fd0f8e140be9dcf0ed5c90d6676",
+    "sources": [
+      {
+        "label": "原作者模型及授权",
+        "url": "https://sketchfab.com/3d-models/an-overgrown-wound-on-a-tree-71cf2fd0f8e140be9dcf0ed5c90d6676"
+      },
+      {
+        "label": "固定版本归档 GLB",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-152/71cf2fd0f8e140be9dcf0ed5c90d6676.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "SM0041",
+    "id": "trees-scan-polyhaven-forest-stump",
+    "name": "苔覆林床低桩",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/tree_stump_01",
+    "sources": [
+      {
+        "label": "原作者及作品",
+        "url": "https://polyhaven.com/a/tree_stump_01"
+      },
+      {
+        "label": "官方资产许可",
+        "url": "https://polyhaven.com/license"
+      },
+      {
+        "label": "网格与贴图文件清单",
+        "url": "https://api.polyhaven.com/files/tree_stump_01"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "SM0042",
+    "id": "trees-scan-2a3ca140b058",
+    "name": "京都立命馆大学绣球花序与枝叶",
+    "author": "Yu",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/hydrangea-macrophylla-ajisai-2a3ca140b058409992ac72b30564cbcf",
+    "sources": [
+      {
+        "label": "原作者模型及授权",
+        "url": "https://sketchfab.com/3d-models/hydrangea-macrophylla-ajisai-2a3ca140b058409992ac72b30564cbcf"
+      },
+      {
+        "label": "固定版本归档 GLB",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-137/2a3ca140b058409992ac72b30564cbcf.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "SM0043",
+    "id": "trees-v4-col-european-olive",
+    "name": "油橄榄",
+    "author": "massive-graphisme",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/old-olive-tree-6328df8a0f214143a880a72b86db2ab4",
+    "origin": "derived"
+  },
+  {
+    "number": "SM0044",
+    "id": "trees-v4-col-jeffrey-pine",
+    "name": "杰弗里松",
+    "author": "Valery.Li",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/tree-exotic-jeffrey-pine-e5de4ce7179e4387961077d6b302494d",
+    "origin": "derived"
+  },
+  {
+    "number": "SM0045",
+    "id": "trees-proc-hz-nandina",
+    "name": "浴鹄湾南天竹",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://www.iplant.cn/foc/pdf/Berberidaceae.pdf",
+    "origin": "generated"
+  },
+  {
+    "number": "SM0046",
+    "id": "trees-v4-hz-chinese-bayberry",
+    "name": "杨梅",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/trees",
+    "origin": "generated"
+  },
+  {
+    "number": "SM0047",
+    "id": "trees-v4-hz-silk-tree",
+    "name": "合欢",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/trees",
+    "origin": "generated"
+  },
+  {
+    "number": "SM0048",
+    "id": "trees-v4-hz-waxplum",
+    "name": "蜡梅",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/trees",
+    "origin": "generated"
+  },
+  {
+    "number": "SM0049",
+    "id": "trees-scan-ec873a576ea7",
+    "name": "山茶带叶花枝",
+    "author": "ffish.asia / floraZia.com",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://sketchfab.com/3d-models/cc0-tsubaki-camellia-japonica-ec873a576ea74ca5a868393c1d24a7b9",
+    "sources": [
+      {
+        "label": "原作者模型及授权",
+        "url": "https://sketchfab.com/3d-models/cc0-tsubaki-camellia-japonica-ec873a576ea74ca5a868393c1d24a7b9"
+      },
+      {
+        "label": "固定版本归档 GLB",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-111/ec873a576ea74ca5a868393c1d24a7b9.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "SM0050",
+    "id": "trees-app-tallow",
+    "name": "全屋智能家居 · 乌桕",
+    "author": "全屋智能家居项目",
+    "license": "作者授权公开下载",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/credits/trees-app-tallow.md",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/credits/trees-app-tallow.md",
+    "origin": "generated"
+  },
+  {
+    "number": "SM0051",
+    "id": "trees-app-camphor",
+    "name": "全屋智能家居 · 老香樟",
+    "author": "全屋智能家居项目",
+    "license": "作者授权公开下载",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/credits/trees-app-camphor.md",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/credits/trees-app-camphor.md",
+    "origin": "generated"
+  },
+  {
+    "number": "SM0052",
+    "id": "trees-v4-hz-tulip-tree",
+    "name": "杭州鹅掌楸",
+    "author": "代码生成世界 contributors；叶片摄影 Étienne Lacroix-Carignan",
+    "license": "MIT；实拍叶片 CC0 1.0",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://www.inaturalist.org/observations/412208528",
+    "origin": "generated"
+  },
+  {
+    "number": "SM0053",
+    "id": "trees-v4-hz-bishopwood",
+    "name": "杭州重阳木",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=242308511",
+    "origin": "generated"
+  },
+  {
+    "number": "SM0054",
+    "id": "trees-v4-hz-crape-myrtle",
+    "name": "杭州紫薇 · 秋季果序",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200014643",
+    "origin": "generated"
+  },
+  {
+    "number": "SM0055",
+    "id": "trees-v4-hz-horned-holly",
+    "name": "环城西路枸骨",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://shflora.ibiodiversity.net/Pages/Ilex_cornuta.html",
+    "origin": "generated"
+  },
+  {
+    "number": "SM0056",
+    "id": "trees-v4-hz-soapberry",
+    "name": "苏堤无患子",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://www.forestry.gov.cn/c/www/lckpjzlm/34299.jhtml",
+    "origin": "generated"
+  },
+  {
+    "number": "SM0057",
+    "id": "trees-v4-hz-purpleleaf-plum",
+    "name": "曲院风荷紫叶李",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200011156",
+    "origin": "generated"
+  },
+  {
+    "number": "SM0058",
+    "id": "trees-v4-hz-glossy-privet",
+    "name": "建德南山路大叶女贞",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://www.iplant.cn/fsz/info/Ligustrum%20lucidum",
+    "origin": "generated"
+  }
+]
